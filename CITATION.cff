@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "HydroTrojan"
+type: software
+authors:
+  - family-names: Esirci
+    given-names: Fatma Nur
+  - family-names: Sungu Terci
+    given-names: Gizem
+license: MIT
+repository-code: "https://github.com/Esirci/hydrotrojan"
+preferred-citation:
+  type: generic
+  title: "HydroTrojan: Evaluating Deep Learning-Based Detection of Cyber-Physical Attacks Caused by Hardware Trojans in Water Distribution Systems"
+  authors:
+    - family-names: Esirci
+      given-names: Fatma Nur
+    - family-names: Sungu Terci
+      given-names: Gizem
+  year: 2026
+  notes: "Under review."

@@ -1,0 +1,3 @@
+style,recall,ttd,FP,f1
+cap (L_T1),0.042,55,1,0.079
+replay (L_T1),0.042,55,1,0.079

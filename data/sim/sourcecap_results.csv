@@ -1,0 +1,7 @@
+name,recall,ttd,TP,FP
+a3_t1_sensor,0.042,55,3,1
+a9_t2_sensor,0.069,29,5,1
+a14_t4_sensor,0.347,4,25,1
+a3_t1_sourcecap,0.097,60,7,1
+a9_t2_sourcecap,0.083,29,6,1
+a14_t4_sourcecap,0.083,6,6,1
